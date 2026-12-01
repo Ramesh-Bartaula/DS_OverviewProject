@@ -8,6 +8,9 @@ public class BinarySearch{
         String[] vehicles = {"V001", "V002", "V003", "V004", "V005", "V006", "V007", "V008", "V009", "V010"};
         String target = "V001";
 
+        System.out.println("--- Original List ---");
+        System.out.println(vehicles);
+
         Arrays.sort(vehicles);
 
         int index = binarySearch(vehicles, target);

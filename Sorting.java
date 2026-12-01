@@ -9,11 +9,15 @@ public class Sorting{
         System.out.println(" ");
         int[] originalArray = {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
 
+
         System.out.println("=== Sorting Algorithms Menu ===");
         System.out.println("1. Bubble Sort");
         System.out.println("2. Quick Sort");
         System.out.println("3. Merge Sort");
         System.out.print("Choose an option (1-3): ");
+
+        System.out.println("--- Original List ---");
+        System.out.println(originalArray);
 
         int choice = scanner.nextInt();
         int[] arr = originalArray.clone(); // Copy original array to avoid modifying it beforehand

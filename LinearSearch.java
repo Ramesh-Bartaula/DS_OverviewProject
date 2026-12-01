@@ -6,6 +6,10 @@ public class LinearSearch{
         System.out.println(" ");
         String[] vehicles = {"Accord", "Accord", "Civic", "Civic", "CR-V", "HR-V", "Odyssey", "Passport", "Pilot", "Ridgeline"};
         String target = "pilot";
+
+        System.out.println("--- Original List ---");
+        System.out.println(vehicles);
+
         int counter = 0;
 
         for (int i = 0; i < vehicles.length; i++) {
