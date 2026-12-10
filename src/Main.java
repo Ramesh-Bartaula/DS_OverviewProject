@@ -12,8 +12,12 @@ public class Main {
             System.out.println("1. Binary Search");
             System.out.println("2. Linear Search");
             System.out.println("3. Sorting Algorithms");
-            System.out.println("4. Exit");
-            System.out.print("Choose an option (1-4): ");
+            System.out.println("4. Binary Search Tree");
+            System.out.println("5. Queue");
+            System.out.println("6. Stack");
+            System.out.println("7. Hash Table");
+            System.out.println("8. Exit");
+            System.out.print("Choose an option (1-8): ");
 
             int choice;
             if (scanner.hasNextInt()) {
@@ -35,11 +39,23 @@ public class Main {
                     Sorting.run(scanner);
                     break;
                 case 4:
+                    BinarySearchTree.main(new String[]{});
+                    break;
+                case 5:
+                    QueueDemo.main(new String[]{});
+                    break;
+                case 6:
+                    StackDemo.main(new String[]{});
+                    break; 
+                case 7:
+                    HashTable.main(new String[]{});
+                    break;   
+                case 8:
                     running = false;
                     System.out.println("Exiting program. Goodbye!");
                     break;
                 default:
-                    System.out.println("Invalid choice! Please choose between 1 and 4.");
+                    System.out.println("Invalid choice! Please choose between 1 and 8.");
             }
         }
         scanner.close();
