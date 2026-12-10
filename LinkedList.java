@@ -1,5 +1,5 @@
 //ex. linked list
-class LinkedList {
+class VehicleLinkedList {
     private static class Node {
         String vehicle;
         Node next;

@@ -10,14 +10,20 @@ public class Sorting{
         int[] originalArray = {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
 
 
-        System.out.println("=== Sorting Algorithms Menu ===");
+        System.out.println("Original array: " + Arrays.toString(originalArray));
+
+        System.out.println("\n=== Sorting Algorithms Menu ===");
         System.out.println("1. Bubble Sort");
         System.out.println("2. Quick Sort");
         System.out.println("3. Merge Sort");
         System.out.print("Choose an option (1-3): ");
 
-        System.out.println("--- Original List ---");
-        System.out.println(originalArray);
+        // Reject anything that is not a number instead of crashing
+        if (!scanner.hasNextInt()) {
+            System.out.println("Invalid input. Please enter 1, 2, or 3.");
+            scanner.next();
+            return;
+        }
 
         int choice = scanner.nextInt();
         int[] arr = originalArray.clone(); // Copy original array to avoid modifying it beforehand

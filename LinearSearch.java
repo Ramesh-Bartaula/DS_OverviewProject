@@ -1,3 +1,4 @@
+import java.util.Arrays;
 
 public class LinearSearch{
     public static void run() {
@@ -8,7 +9,7 @@ public class LinearSearch{
         String target = "pilot";
 
         System.out.println("--- Original List ---");
-        System.out.println(vehicles);
+        System.out.println(Arrays.toString(vehicles));
 
         int counter = 0;
 

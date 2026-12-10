@@ -9,7 +9,7 @@ public class BinarySearch{
         String target = "V001";
 
         System.out.println("--- Original List ---");
-        System.out.println(vehicles);
+        System.out.println(Arrays.toString(vehicles));
 
         Arrays.sort(vehicles);
 
