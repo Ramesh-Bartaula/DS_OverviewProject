@@ -16,8 +16,10 @@ public class Main {
             System.out.println("5. Queue");
             System.out.println("6. Stack");
             System.out.println("7. Hash Table");
-            System.out.println("8. Exit");
-            System.out.print("Choose an option (1-8): ");
+            System.out.println("8. Graph");
+            System.out.println("9. Exit");
+
+            System.out.print("Choose an option (1-9): ");
 
             int choice;
             if (scanner.hasNextInt()) {
