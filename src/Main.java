@@ -57,7 +57,7 @@ public class Main {
                     System.out.println("Exiting program. Goodbye!");
                     break;
                 default:
-                    System.out.println("Invalid choice! Please choose between 1 and 8.");
+                    System.out.println("Invalid choice! Please choose between 1 and 9.");
             }
         }
         scanner.close();
