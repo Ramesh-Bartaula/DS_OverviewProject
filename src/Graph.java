@@ -80,7 +80,7 @@ public class Graph {
         }
     }
 
-    public static void run(String[] args) {
+    public static void main(String[] args) {
         Graph graph = new Graph();
 
         // Add vertices (Vehicles)

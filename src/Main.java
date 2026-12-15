@@ -49,8 +49,10 @@ public class Main {
                     break; 
                 case 7:
                     HashTable.main(new String[]{});
-                    break;   
+                    break;  
                 case 8:
+                    Graph.main(new String[]{}); 
+                case 9:
                     running = false;
                     System.out.println("Exiting program. Goodbye!");
                     break;
