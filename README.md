@@ -4,7 +4,7 @@ A menu-driven Java console program built around a small vehicle dataset for a fi
 
 **Author:** Marisa Anais Fuentes and Ramesh Bartaula
 
-**Status:** In progress. Arrays, ArrayList, linked list, two searches and three sorts are done. Queue, stack, binary tree, hash table and graph are still being added.
+**Status:** Done!! Arrays, ArrayList, linked list, two searches and three sorts are done. Queue, stack, binary tree, hash table and graph are still being added.
 
 ## How to Run
 
