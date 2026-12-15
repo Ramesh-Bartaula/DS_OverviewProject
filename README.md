@@ -58,11 +58,11 @@ The data is written directly into the Java source files, so there is no external
 | Bubble sort | `Sorting.java` | Done | O(n²). Prints every swap |
 | Quick sort | `Sorting.java` | Done | O(n log n) on average. Prints each partition and pivot |
 | Merge sort | `Sorting.java` | Done | O(n log n). Prints each split and merge |
-| Queue | To be added | In progress | First in, first out |
-| Stack | To be added | In progress | Last in, first out |
-| Binary tree | To be added | In progress | Ordered tree of vehicle IDs |
-| Hash table | To be added | In progress | Key-to-record lookup |
-| Graph | To be added | In progress | Connected locations or records |
+| Queue | To be added | Done | First in, first out |
+| Stack | To be added | Done | Last in, first out |
+| Binary tree | To be added | Done | Ordered tree of vehicle IDs |
+| Hash table | To be added | Done | Key-to-record lookup |
+| Graph | To be added | Done | Connected locations or records |
 
 ## What Each Demo Does
 
