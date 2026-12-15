@@ -24,7 +24,12 @@ The program shows a menu:
 | 1 | Binary search |
 | 2 | Linear search |
 | 3 | Sorting menu (1 bubble, 2 quick, 3 merge) |
-| 4 | Exit |
+| 4 | Binary Search Tree |
+| 5 | Queue |
+| 6 | Stack |
+| 7 | Hash Table |
+| 8 | Graph |
+| 9 | Exit |
 
 Anything that is not a number is rejected and the menu appears again.
 
